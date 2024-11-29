@@ -14,4 +14,20 @@ Methodology. The project concept consists of 4 interdependent modules (Fig. 1): 
 
 
 
-The **Project** is awarded by the Latvian Council of Science grant No. VPP-VARAM-DABA-2024/1-0002
+The **Project** is awarded by the Latvian Council of Science grant No. VPP-VARAM-DABA-2024/1-0002. The Project begun at 2024-10-10 and is supposed to deliver results bu the end of 2026.
+
+Project's core team:
+
+* Ainārs Auniņš (project lead) ORCID: [0000-0002-6051-1879](https://orcid.org/0000-0002-6051-1879)
+
+* Ivo Vinogradovs (co-lead) ORCID: [0000-0001-5760-8058](https://orcid.org/0000-0001-5760-8058)
+
+* Solvita Rūsiņa (WP 1 lead) ORCID: [0000-0002-9580-4110](https://orcid.org/0000-0002-9580-4110)
+
+* Andris Avotiņš (WP 2 lead) ORCID: [0000-0001-8582-0822](https://orcid.org/0000-0001-8582-0822)
+
+* Anna Mežaka (WP 3 co-lead) ORCID: [0000-0002-1900-8614](https://orcid.org/0000-0002-1900-8614)
+
+* Liene Auniņa (WP 3 co-lead) ORCID: [0000-0002-3430-5668](https://orcid.org/0000-0002-3430-5668)
+
+* Aleksejs Nipers (WP 4 lead) ORCID: [0000-0002-6496-6694](https://orcid.org/0000-0002-6496-6694)
