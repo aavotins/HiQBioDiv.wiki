@@ -12,9 +12,11 @@ The specific **objectives** of the project are:
 
 Methodology. The project concept consists of 4 interdependent modules (Fig. 1): 1) data preparation and preprocessing; 2) species distribution modelling and spatial conservation prioritisation; 3) in-depth studies of selected EU-protected species and habitats with unfavourable conservation status; and 4) integrated socio-ecological analysis and evaluation. Additionally, the 5th module has a task to manage the project and collect, summarise, and disseminate the results achieved in the other modules.
 
+![The Projects Workflow](https://github.com/aavotins/HiQBioDiv/blob/main/Atteli/ProjectWorkflow.png)
+Figure 1. The Projects Workflow
 
 
-The **Project** is awarded by the Latvian Council of Science grant No. VPP-VARAM-DABA-2024/1-0002. The Project begun at 2024-10-10 and is supposed to deliver results bu the end of 2026.
+The **Project** is awarded by the Latvian Council of Science grant No. VPP-VARAM-DABA-2024/1-0002. The Project begun at 2024-10-10 and is supposed to deliver results by the end of 2026.
 
 Project's core team:
 
